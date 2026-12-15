@@ -263,6 +263,16 @@
       <p class="text-stone-400 text-xs sm:text-sm">
         (धर्म जागरण ट्रस्ट भव्य आध्यात्मिक पायी यात्रा • सकल नाथशक्ती नाथ संघटना)
       </p>
+
+      <!-- Live Visitor Counter Badge -->
+      <div class="pt-4">
+        <div class="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-white/10 border border-orange-500/50 text-amber-300 font-bold text-sm sm:text-base shadow-md">
+          <span>🚩 एकूण नाथभक्त भेट:</span>
+          <span id="visitor-count" class="text-white font-extrabold text-base sm:text-lg tracking-wide">...</span>
+          <span>🚩</span>
+        </div>
+      </div>
+
       <div class="pt-4 text-amber-400 font-extrabold text-base sm:text-lg">
         🔔 ॥ आदेश! अलख निरंजन! ॥ 🔔
       </div>
@@ -384,6 +394,28 @@
       const msg = `🚩 *॥ आदेश! ॥ चलो मच्छिंद्र गोरख आया ॥* 🚩\n\nमी *${name}*${placeText}, दिनांक *११, १२ आणि १३ जानेवारी २०२७* रोजी होणाऱ्या *नाथ जागृती यात्रा (वर्ष ३ रे)* मध्ये धर्मरक्षणासाठी सहभागी होण्याचा संकल्प करत आहे!\n\nआमंत्रक: *नाथशक्ती संघटना महाराष्ट्र राज्य*\n\n👇 तुम्हीही तुमचे डिजिटल संकल्प पत्र तयार करा:\n${pageUrl}`;
       window.open(`https://wa.me/?text=${encodeURIComponent(msg)}`, "_blank");
     }
+
+    // Live Visitor Counter (Marathi Digits)
+    function toMarathiDigits(num) {
+      const marathi = ['०', '१', '२', '३', '४', '५', '६', '७', '८', '९'];
+      return String(num).replace(/\d/g, d => marathi[d]);
+    }
+
+    async function loadVisitorCounter() {
+      const countEl = document.getElementById("visitor-count");
+      try {
+        const res = await fetch("https://api.counterapi.dev/v1/nathshakti-yatra-2027/visits/up");
+        const data = await res.json();
+        if (data && typeof data.count === "number") {
+          countEl.textContent = toMarathiDigits(data.count);
+        } else {
+          countEl.textContent = "१+";
+        }
+      } catch (e) {
+        countEl.textContent = "१+";
+      }
+    }
+    loadVisitorCounter();
   </script>
 </body>
 </html>
