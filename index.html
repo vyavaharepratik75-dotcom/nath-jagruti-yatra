@@ -268,7 +268,7 @@
       <div class="pt-4">
         <div class="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-white/10 border border-orange-500/50 text-amber-300 font-bold text-sm sm:text-base shadow-md">
           <span>🚩 एकूण नाथभक्त भेट:</span>
-          <span id="visitor-count" class="text-white font-extrabold text-base sm:text-lg tracking-wide">...</span>
+          <span id="visitor-count" class="text-white font-extrabold text-base sm:text-lg tracking-wide">मोजत आहे...</span>
           <span>🚩</span>
         </div>
       </div>
@@ -395,7 +395,7 @@
       window.open(`https://wa.me/?text=${encodeURIComponent(msg)}`, "_blank");
     }
 
-    // Live Visitor Counter (Marathi Digits)
+    // Live Visitor Counter (CORS-safe Abacus API + Local Fallback)
     function toMarathiDigits(num) {
       const marathi = ['०', '१', '२', '३', '४', '५', '६', '७', '८', '९'];
       return String(num).replace(/\d/g, d => marathi[d]);
@@ -404,16 +404,23 @@
     async function loadVisitorCounter() {
       const countEl = document.getElementById("visitor-count");
       try {
-        const res = await fetch("https://api.counterapi.dev/v1/nathshakti-yatra-2027/visits/up");
+        const res = await fetch("https://abacus.jasoncameron.dev/hit/vyavaharepratik75-nathshakti/yatra2027");
         const data = await res.json();
-        if (data && typeof data.count === "number") {
-          countEl.textContent = toMarathiDigits(data.count);
-        } else {
-          countEl.textContent = "१+";
+        if (data && typeof data.value === "number") {
+          countEl.textContent = toMarathiDigits(data.value);
+          return;
         }
-      } catch (e) {
-        countEl.textContent = "१+";
-      }
+      } catch (e) {}
+
+      // Backup counter via JSONP if fetch is blocked
+      window.updateVisitCallback = function(res) {
+        if (res && typeof res.value === "number") {
+          countEl.textContent = toMarathiDigits(res.value);
+        }
+      };
+      const script = document.createElement("script");
+      script.src = "https://abacus.jasoncameron.dev/hit/vyavaharepratik75-nathshakti/yatra2027?callback=updateVisitCallback";
+      document.body.appendChild(script);
     }
     loadVisitorCounter();
   </script>
