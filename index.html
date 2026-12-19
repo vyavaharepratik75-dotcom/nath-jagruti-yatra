@@ -219,39 +219,411 @@
       </div>
     </section>
 
-    <!-- Leadership Section -->
-    <section class="bg-white rounded-3xl p-6 sm:p-8 card-shadow border border-orange-200/70">
-      <div class="text-center mb-6">
-        <span class="text-xs font-bold text-[#EE7624]">समिती व मार्गदर्शन</span>
-        <h2 class="heading-font text-2xl sm:text-4xl text-[#1A1A1A] mt-1">🌟 आयोजक व प्रमुख नेतृत्व</h2>
+    <!-- Invitation Callout Line (Replaces Leadership Names) -->
+    <section class="bg-white rounded-3xl p-8 sm:p-10 card-shadow border-2 border-[#EE7624]/60 text-center">
+      <p class="text-xl sm:text-3xl font-extrabold text-[#1A1A1A] leading-snug">
+        🚩 नाथशक्ती संघटना महाराष्ट्र राज्य व धर्म जागरण ट्रस्ट आयोजित नाथ जागृती यात्रेत <span class="text-[#EE7624]">आम्हीही येत आहोत, तुम्हीही या!</span> 🚩
+      </p>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-[#1A1A1A] text-white py-10 px-4 text-center border-t-4 border-[#EE7624]">
+    <div class="max-w-3xl mx-auto space-y-2">
+      <p class="text-orange-400 font-bold text-sm">🚩 आमंत्रक 🚩</p>
+      <h3 class="heading-font text-2xl sm:text-3xl text-white">नाथशक्ती संघटना महाराष्ट्र राज्य</h3>
+      <p class="text-stone-400 text-xs sm:text-sm">
+        (धर्म जागरण ट्रस्ट भव्य आध्यात्मिक पायी यात्रा • सकल नाथशक्ती नाथ संघटना)
+      </p>
+
+      <!-- Live Visitor Counter Badge -->
+      <div class="pt-4">
+        <div class="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-white/10 border border-orange-500/50 text-amber-300 font-bold text-sm sm:text-base shadow-md">
+          <span>🚩 एकूण नाथभक्त भेट:</span>
+          <span id="visitor-count" class="text-white font-extrabold text-base sm:text-lg tracking-wide">मोजत आहे...</span>
+          <span>🚩</span>
+        </div>
       </div>
 
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
-        <div class="p-4 rounded-2xl bg-[#FAF4E8] border border-orange-200">
-          <div class="text-xs font-bold text-[#EE7624]">🔸 मुख्य नियोजक</div>
-          <div class="text-lg font-extrabold text-[#1A1A1A] mt-1">धर्म जागरण ट्रस्ट</div>
-        </div>
-        <div class="p-4 rounded-2xl bg-[#FAF4E8] border border-orange-200">
-          <div class="text-xs font-bold text-[#EE7624]">🔸 राष्ट्रीय अध्यक्ष</div>
-          <div class="text-lg font-extrabold text-[#1A1A1A] mt-1">गणेशनाथ धायडे <span class="block text-sm font-bold text-stone-600 mt-0.5">(नाथशक्ती संघटना)</span></div>
-        </div>
-        <div class="p-4 rounded-2xl bg-[#FAF4E8] border border-orange-200">
-          <div class="text-xs font-bold text-[#EE7624]">🔸 राष्ट्रीय उपाध्यक्ष</div>
-          <div class="text-lg font-extrabold text-[#1A1A1A] mt-1">गणेश अहिरे <span class="block text-sm font-bold text-stone-600 mt-0.5">(नाथशक्ती संघटना)</span></div>
-        </div>
-        <div class="p-4 rounded-2xl bg-[#FAF4E8] border border-orange-200">
-          <div class="text-xs font-bold text-[#EE7624]">🔸 पूर्व प्रदेशाध्यक्ष</div>
-          <div class="text-lg font-extrabold text-[#1A1A1A] mt-1">तुषार दादा पगार <span class="block text-sm font-bold text-stone-600 mt-0.5">(नाथशक्ती संघटना)</span></div>
-        </div>
-        <div class="p-4 rounded-2xl bg-[#FAF4E8] border border-orange-200">
-          <div class="text-xs font-bold text-[#EE7624]">🔸 संपर्क प्रमुख</div>
-          <div class="text-lg font-extrabold text-[#1A1A1A] mt-1">हेमंत भाऊ विसपुते <span class="block text-sm font-bold text-stone-600 mt-0.5">(नाथशक्ती संघटना)</span></div>
-        </div>
-        <div class="p-4 rounded-2xl bg-[#FAF4E8] border border-orange-200">
-          <div class="text-xs font-bold text-[#EE7624]">🔸 महाराष्ट्र राज्य कार्यकारिणी सदस्य</div>
-          <div class="text-lg font-extrabold text-[#1A1A1A] mt-1">प्रतिक कैलास व्यवहारे <span class="block text-sm font-bold text-stone-600 mt-0.5">(नाथशक्ती संघटना)</span></div>
+      <div class="pt-4 text-amber-400 font-extrabold text-base sm:text-lg">
+        🔔 ॥ आदेश! अलख निरंजन! ॥ 🔔
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Route Stops Data
+    const stops = [
+      {
+        name: "श्री क्षेत्र गोरक्षनाथ गड (मांजरसुंबा)",
+        badge: "प्रारंभ स्थान • टप्पा १",
+        desc: "यात्रेचे पवित्र प्रारंभ स्थान. महाआरती, भगव्या ध्वजाचे पूजन आणि नवनाथांच्या जयघोषात पायी यात्रेचे प्रस्थान."
+      },
+      {
+        name: "डोंगरगण",
+        badge: "टप्पा २",
+        desc: "डोंगरगण येथील ग्रामस्थ व नाथभक्तांकडून यात्रेचे भव्य स्वागत आणि धर्मजागृती संकीर्तन."
+      },
+      {
+        name: "जेऊर",
+        badge: "टप्पा ३",
+        desc: "जेऊर परिसरातील सर्व हिंदू संघटना व कार्यकर्त्यांच्या सहभागाने भव्य धर्मफेरी व स्वागत."
+      },
+      {
+        name: "मिरी",
+        badge: "टप्पा ४",
+        desc: "मिरी येथे समाजसंघटन व धर्मरक्षणाचा संदेश देत यात्रेचा पुढील प्रवास."
+      },
+      {
+        name: "जवखेड",
+        badge: "टप्पा ५",
+        desc: "जवखेड येथील नाथभक्तांच्या उत्साहात धर्मशक्तीचे भव्य प्रदर्शन व स्वागत."
+      },
+      {
+        name: "श्री क्षेत्र मढी",
+        badge: "पवित्र मुक्काम • टप्पा ६",
+        desc: "श्री क्षेत्र कानिफनाथ महाराज संजीवन समाधी स्थळी दर्शन, महाप्रसादाचे आयोजन व धर्मसभा."
+      },
+      {
+        name: "श्री क्षेत्र मायंबा",
+        badge: "समारोप स्थान • टप्पा ७",
+        desc: "श्री क्षेत्र मच्छिंद्रनाथ समाधी स्थळी (मायंबा) भव्य महाआरती आणि यात्रेची सांगता."
+      }
+    ];
+
+    let activeStop = 0;
+    const buttonsContainer = document.getElementById("route-buttons");
+
+    function renderRoute() {
+      buttonsContainer.innerHTML = "";
+      stops.forEach((stop, index) => {
+        const btn = document.createElement("button");
+        const isActive = index === activeStop;
+        btn.className = `px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold transition flex items-center gap-1.5 ${
+          isActive
+            ? "bg-[#EE7624] text-white shadow-md scale-105"
+            : "bg-[#FAF4E8] text-[#1A1A1A] border border-orange-200 hover:bg-orange-100"
+        }`;
+        btn.innerHTML = `<span>🚩 ${stop.name}</span>`;
+        btn.onclick = () => {
+          activeStop = index;
+          renderRoute();
+        };
+        buttonsContainer.appendChild(btn);
+
+        if (index < stops.length - 1) {
+          const arrow = document.createElement("span");
+          arrow.className = "text-orange-500 font-bold text-sm";
+          arrow.textContent = "➔";
+          buttonsContainer.appendChild(arrow);
+        }
+      });
+
+      document.getElementById("stop-title").textContent = stops[activeStop].name;
+      document.getElementById("stop-badge").textContent = stops[activeStop].badge;
+      document.getElementById("stop-desc").textContent = stops[activeStop].desc;
+    }
+    renderRoute();
+
+    // Countdown Timer to Jan 11, 2027
+    const targetDate = new Date("2027-01-11T06:00:00+05:30").getTime();
+    function updateCountdown() {
+      const now = new Date().getTime();
+      const diff = targetDate - now;
+      if (diff <= 0) return;
+
+      const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+      const hours = Math.floor((diff / (1000 * 60 * 60)) % 24);
+      const minutes = Math.floor((diff / 1000 / 60) % 60);
+      const seconds = Math.floor((diff / 1000) % 60);
+
+      document.getElementById("days").textContent = String(days).padStart(2, "0");
+      document.getElementById("hours").textContent = String(hours).padStart(2, "0");
+      document.getElementById("minutes").textContent = String(minutes).padStart(2, "0");
+      document.getElementById("seconds").textContent = String(seconds).padStart(2, "0");
+    }
+    updateCountdown();
+    setInterval(updateCountdown, 1000);
+
+    // Live Pledge Card Preview
+    const nameInput = document.getElementById("devotee-name");
+    const villageInput = document.getElementById("devotee-village");
+    const previewName = document.getElementById("preview-name");
+    const previewVillage = document.getElementById("preview-village");
+
+    nameInput.addEventListener("input", () => {
+      previewName.textContent = nameInput.value.trim() || "[तुमचे नाव]";
+    });
+    villageInput.addEventListener("input", () => {
+      previewVillage.textContent = villageInput.value.trim() || "तुमचे गाव";
+    });
+
+    function sharePledgeWhatsApp() {
+      const name = nameInput.value.trim() || "एक नाथभक्त";
+      const village = villageInput.value.trim();
+      const placeText = village ? ` (${village})` : "";
+      const pageUrl = window.location.href;
+      const msg = `🚩 *॥ आदेश! ॥ चलो मच्छिंद्र गोरख आया ॥* 🚩\n\nमी *${name}*${placeText}, दिनांक *११, १२ आणि १३ जानेवारी २०२७* रोजी होणाऱ्या *नाथ जागृती यात्रा (वर्ष ३ रे)* मध्ये धर्मरक्षणासाठी सहभागी होण्याचा संकल्प करत आहे!\n\nआमंत्रक: *नाथशक्ती संघटना महाराष्ट्र राज्य*\n\n👇 तुम्हीही तुमचे डिजिटल संकल्प पत्र तयार करा:\n${pageUrl}`;
+      window.open(`https://wa.me/?text=${encodeURIComponent(msg)}`, "_blank");
+    }
+
+    // Live Visitor Counter (CORS-safe Abacus API + Local Fallback)
+    function toMarathiDigits(num) {
+      const marathi = ['०', '१', '२', '३', '४', '५', '६', '७', '८', '९'];
+      return String(num).replace(/\d/g, d => marathi[d]);
+    }
+
+    async function loadVisitorCounter() {
+      const countEl = document.getElementById("visitor-count");
+      try {
+        const res = await fetch("https://abacus.jasoncameron.dev/hit/vyavaharepratik75-nathshakti/yatra2027");
+        const data = await res.json();
+        if (data && typeof data.value === "number") {
+          countEl.textContent = toMarathiDigits(data.value);
+          return;
+        }
+      } catch (e) {}
+
+      // Backup counter via JSONP if fetch is blocked
+      window.updateVisitCallback = function(res) {
+        if (res && typeof res.value === "number") {
+          countEl.textContent = toMarathiDigits(res.value);
+        }
+      };
+      const script = document.createElement("script");
+      script.src = "https://abacus.jasoncameron.dev/hit/vyavaharepratik75-nathshakti/yatra2027?callback=updateVisitCallback";
+      document.body.appendChild(script);
+    }
+    loadVisitorCounter();
+  </script>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="mr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>नाथ जागृती यात्रा (वर्ष ३ रे) | नाथशक्ती संघटना महाराष्ट्र राज्य</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <style>
+    * {
+      font-family: 'Noto Sans Devanagari', sans-serif !important;
+      font-feature-settings: "kern" 1, "liga" 1, "clig" 1;
+      text-rendering: optimizeLegibility;
+    }
+    body {
+      background-color: #FAF4E8;
+      color: #1A1A1A;
+      scroll-behavior: smooth;
+    }
+    .heading-font {
+      font-weight: 900;
+      letter-spacing: 0;
+    }
+    .saffron-gradient {
+      background: linear-gradient(135deg, #EE7624 0%, #C84B08 100%);
+    }
+    .dark-header {
+      background: radial-gradient(circle at top, #2B2118 0%, #14110F 100%);
+    }
+    .card-shadow {
+      box-shadow: 0 10px 25px -5px rgba(26, 26, 26, 0.08), 0 4px 10px -4px rgba(238, 118, 36, 0.12);
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-orange-600 selection:text-white">
+
+  <!-- Top Invocation Bar -->
+  <div class="bg-[#1A1A1A] text-amber-400 text-center py-2.5 px-4 text-sm md:text-base font-bold border-b border-orange-600/40">
+    🚩 ॥ आदेश! ॥ चलो मच्छिंद्र गोरख आया ॥ 🚩
+  </div>
+
+  <!-- Hero Section -->
+  <header class="dark-header text-white pt-10 pb-14 px-4 relative overflow-hidden border-b-4 border-[#EE7624]">
+    <div class="max-w-4xl mx-auto text-center relative z-10">
+      <div class="inline-block px-5 py-2 rounded-full bg-orange-600/20 border border-orange-500/50 text-orange-300 font-bold text-sm md:text-base mb-5">
+        🚩 नाथशक्ती संघटना महाराष्ट्र राज्य 🚩
+      </div>
+
+      <p class="text-orange-400 font-bold text-base md:text-lg mb-2">
+        🕉️ भव्य जाहीर आवाहन 🕉️
+      </p>
+
+      <h1 class="heading-font text-3xl sm:text-5xl md:text-6xl text-white leading-tight mb-3">
+        नाथ जागृती यात्रा <span class="text-[#EE7624]">(वर्ष ३ रे)</span>
+      </h1>
+
+      <p class="text-stone-300 max-w-2xl mx-auto text-base md:text-lg leading-relaxed mt-4">
+        भगव्याच्या साक्षीने आणि नवनाथांच्या आशीर्वादाने, पुन्हा एकदा धर्मजागृतीचे रणशिंग फुंकले जाणार आहे! ही केवळ पायी वारी नसून, <span class="text-amber-300 font-bold">समाजसंघटनेचा एक ऐतिहासिक महायज्ञ</span> आहे.
+      </p>
+
+      <p class="text-xs sm:text-sm text-stone-400 mt-3">
+        आयोजक: धर्म जागरण ट्रस्ट भव्य आध्यात्मिक पायी यात्रा आणि सकल नाथशक्ती नाथ संघटना यांच्या संयुक्त विद्यमाने आयोजित
+      </p>
+
+      <!-- Date Highlight -->
+      <div class="mt-8 inline-flex flex-col sm:flex-row items-center gap-3 bg-[#EE7624] text-white px-7 py-3.5 rounded-2xl shadow-lg shadow-orange-900/40">
+        <span class="text-sm font-bold bg-black/25 px-3 py-1 rounded-lg">यात्रेचा दिनांक</span>
+        <span class="text-xl sm:text-2xl font-extrabold">🗓️ ११, १२ आणि १३ जानेवारी २०२७</span>
+      </div>
+
+      <!-- Live Countdown -->
+      <div class="mt-8 max-w-xl mx-auto">
+        <p class="text-xs font-semibold text-stone-400 mb-3">यात्रेस उरलेला कालावधी</p>
+        <div class="grid grid-cols-4 gap-2 sm:gap-4 text-center" id="countdown">
+          <div class="bg-white/10 backdrop-blur-sm border border-white/15 rounded-xl p-3">
+            <div id="days" class="text-2xl sm:text-3xl font-extrabold text-orange-400">--</div>
+            <div class="text-xs text-stone-300 mt-1">दिवस</div>
+          </div>
+          <div class="bg-white/10 backdrop-blur-sm border border-white/15 rounded-xl p-3">
+            <div id="hours" class="text-2xl sm:text-3xl font-extrabold text-orange-400">--</div>
+            <div class="text-xs text-stone-300 mt-1">तास</div>
+          </div>
+          <div class="bg-white/10 backdrop-blur-sm border border-white/15 rounded-xl p-3">
+            <div id="minutes" class="text-2xl sm:text-3xl font-extrabold text-orange-400">--</div>
+            <div class="text-xs text-stone-300 mt-1">मिनिटे</div>
+          </div>
+          <div class="bg-white/10 backdrop-blur-sm border border-white/15 rounded-xl p-3">
+            <div id="seconds" class="text-2xl sm:text-3xl font-extrabold text-orange-400">--</div>
+            <div class="text-xs text-stone-300 mt-1">सेकंद</div>
+          </div>
         </div>
       </div>
+
+      <!-- Quick CTA -->
+      <div class="mt-8 flex flex-wrap justify-center gap-3">
+        <a href="#pledge-section" class="px-6 py-3 rounded-xl bg-white text-[#1A1A1A] font-bold hover:bg-amber-100 transition shadow">
+          🪪 डिजिटल संकल्प पत्र तयार करा
+        </a>
+        <a href="#route-section" class="px-6 py-3 rounded-xl bg-white/10 border border-white/25 text-white font-semibold hover:bg-white/20 transition">
+          🗺️ संपूर्ण मार्ग पहा
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="max-w-4xl mx-auto px-4 py-10 space-y-12">
+
+    <!-- Interactive Route Section -->
+    <section id="route-section" class="bg-white rounded-3xl p-6 sm:p-8 card-shadow border border-orange-200/70">
+      <div class="text-center mb-6">
+        <span class="text-xs font-bold text-[#EE7624]">पायी यात्रा मार्गक्रम</span>
+        <h2 class="heading-font text-2xl sm:text-4xl text-[#1A1A1A] mt-1">🗺️ यात्रेचा संपूर्ण मार्ग</h2>
+        <p class="text-sm text-stone-600 mt-1">प्रत्येक टप्प्यावर क्लिक करून माहिती पहा</p>
+      </div>
+
+      <!-- Route Pills -->
+      <div class="flex flex-wrap items-center justify-center gap-2 sm:gap-3" id="route-buttons"></div>
+
+      <!-- Selected Stop Detail Card -->
+      <div id="route-detail" class="mt-6 bg-[#FAF4E8] border-l-4 border-[#EE7624] rounded-2xl p-5 transition-all">
+        <div class="flex items-center justify-between flex-wrap gap-2">
+          <h3 id="stop-title" class="text-xl font-extrabold text-[#1A1A1A]"></h3>
+          <span id="stop-badge" class="text-xs font-bold px-3 py-1 rounded-full bg-orange-600 text-white"></span>
+        </div>
+        <p id="stop-desc" class="text-stone-700 mt-2 text-sm sm:text-base leading-relaxed"></p>
+      </div>
+    </section>
+
+    <!-- Resolutions / Sankalp Section -->
+    <section class="space-y-6">
+      <div class="text-center">
+        <span class="text-xs font-bold text-[#EE7624]">धर्मजागृतीचा निर्धार</span>
+        <h2 class="heading-font text-2xl sm:text-4xl text-[#1A1A1A] mt-1">🔱 यात्रेचे प्रमुख संकल्प आणि उद्दिष्टे</h2>
+      </div>
+
+      <div class="grid sm:grid-cols-2 gap-4">
+        <div class="bg-white p-5 rounded-2xl card-shadow border border-orange-100">
+          <div class="text-2xl mb-2">✨</div>
+          <h3 class="font-extrabold text-lg text-[#1A1A1A]">नाथ संप्रदाय व समाजसंघटन</h3>
+          <p class="text-stone-600 text-sm mt-1.5 leading-relaxed">संतांप्रमाणे एकत्र भ्रमण करून समाजाला संघटित करणे आणि धर्मप्रचार करणे.</p>
+        </div>
+
+        <div class="bg-white p-5 rounded-2xl card-shadow border border-orange-100">
+          <div class="text-2xl mb-2">🛡️</div>
+          <h3 class="font-extrabold text-lg text-[#1A1A1A]">धर्मांतर विरोध</h3>
+          <p class="text-stone-600 text-sm mt-1.5 leading-relaxed">समाजावर होणारे अवैध धर्मांतर रोखणे.</p>
+        </div>
+
+        <div class="bg-white p-5 rounded-2xl card-shadow border border-orange-100">
+          <div class="text-2xl mb-2">⚔️</div>
+          <h3 class="font-extrabold text-lg text-[#1A1A1A]">लव्ह जिहाद विरोध व महिला संरक्षण</h3>
+          <p class="text-stone-600 text-sm mt-1.5 leading-relaxed">माता-भगिनींचे रक्षण करणे आणि 'लव्ह जिहाद'ला सडेतोड उत्तर देऊन समाजामध्ये जनजागृती करणे.</p>
+        </div>
+
+        <div class="bg-white p-5 rounded-2xl card-shadow border border-orange-100">
+          <div class="text-2xl mb-2">🏔️</div>
+          <h3 class="font-extrabold text-lg text-[#1A1A1A]">लँड जिहाद विरोध</h3>
+          <p class="text-stone-600 text-sm mt-1.5 leading-relaxed">'लँड जिहाद'सारख्या प्रकारांना आळा घालून समाज आणि भूमीचे रक्षण करणे.</p>
+        </div>
+
+        <div class="bg-white p-5 rounded-2xl card-shadow border border-orange-100 sm:col-span-2">
+          <div class="text-2xl mb-2">🔥</div>
+          <h3 class="font-extrabold text-lg text-[#1A1A1A]">धर्मशक्तीचे प्रदर्शन</h3>
+          <p class="text-stone-600 text-sm mt-1.5 leading-relaxed">धर्मकार्यातून संघटनेचे अफाट बळ दाखवून देणे.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Appeal Banner -->
+    <section class="saffron-gradient text-white rounded-3xl p-6 sm:p-8 text-center shadow-xl">
+      <h2 class="heading-font text-2xl sm:text-3xl mb-3">🙏 सर्व नाथभक्तांना आणि धर्मप्रेमींना कळकळीचे आवाहन</h2>
+      <p class="text-orange-50 max-w-2xl mx-auto text-base sm:text-lg leading-relaxed">
+        सर्व नाथभक्त, विविध हिंदू संघटना आणि धर्मकार्य करणाऱ्या सर्व कार्यकर्त्यांनी या तीन दिवसीय पायी यात्रेत मोठ्या संख्येने सहभागी व्हावे आणि धर्मरक्षणासाठी आपले पाऊल पुढे टाकावे!
+      </p>
+    </section>
+
+    <!-- Interactive Digital Pledge Card Generator -->
+    <section id="pledge-section" class="bg-white rounded-3xl p-6 sm:p-8 card-shadow border border-orange-200/80">
+      <div class="text-center mb-6">
+        <span class="text-xs font-bold text-[#EE7624]">सहभाग नोंदवा</span>
+        <h2 class="heading-font text-2xl sm:text-4xl text-[#1A1A1A] mt-1">🪪 डिजिटल सहभाग संकल्प पत्र</h2>
+        <p class="text-sm text-stone-600 mt-1">तुमचे नाव व गाव लिहून स्वतःचे संकल्प पत्र तयार करा आणि व्हॉट्सॲपवर शेअर करा</p>
+      </div>
+
+      <div class="grid md:grid-cols-2 gap-6 items-center">
+        <!-- Input Form -->
+        <div class="space-y-4">
+          <div>
+            <label class="block text-sm font-bold text-stone-700 mb-1">तुमचे पूर्ण नाव</label>
+            <input type="text" id="devotee-name" placeholder="उदा. प्रतिक कैलास व्यवहारे" class="w-full px-4 py-3 rounded-xl border border-stone-300 focus:outline-none focus:border-[#EE7624] bg-[#FAF4E8]/50" />
+          </div>
+          <div>
+            <label class="block text-sm font-bold text-stone-700 mb-1">तुमचे गाव / तालुका / जिल्हा</label>
+            <input type="text" id="devotee-village" placeholder="उदा. हंगा, ता. पारनेर, जि. अहिल्यानगर" class="w-full px-4 py-3 rounded-xl border border-stone-300 focus:outline-none focus:border-[#EE7624] bg-[#FAF4E8]/50" />
+          </div>
+          <button onclick="sharePledgeWhatsApp()" class="w-full py-3.5 px-5 rounded-xl bg-green-600 hover:bg-green-700 text-white font-bold text-base shadow-md transition flex items-center justify-center gap-2">
+            <span>📲 व्हॉट्सॲपवर संकल्प शेअर करा</span>
+          </button>
+        </div>
+
+        <!-- Live Preview Card -->
+        <div class="dark-header text-white rounded-2xl p-6 border-2 border-[#EE7624] relative overflow-hidden shadow-lg">
+          <div class="text-center border-b border-white/15 pb-3 mb-4">
+            <p class="text-xs text-amber-400 font-bold">॥ आदेश! ॥ चलो मच्छिंद्र गोरख आया ॥</p>
+            <h3 class="heading-font text-xl sm:text-2xl text-white mt-1">नाथ जागृती यात्रा (वर्ष ३ रे)</h3>
+            <p class="text-xs text-orange-300 font-semibold mt-0.5">नाथशक्ती संघटना महाराष्ट्र राज्य</p>
+          </div>
+          <p class="text-sm text-stone-200 leading-relaxed text-center">
+            मी, <span id="preview-name" class="text-amber-300 font-extrabold underline decoration-orange-500">[तुमचे नाव]</span>
+            (<span id="preview-village" class="text-stone-300 font-semibold">तुमचे गाव</span>),
+            दिनांक <span class="text-white font-bold">११, १२ आणि १३ जानेवारी २०२७</span> रोजी होणाऱ्या या भव्य पायी यात्रेत धर्मरक्षणासाठी सहभागी होण्याचा संकल्प करत आहे!
+          </p>
+          <div class="mt-4 pt-3 border-t border-white/15 text-center text-xs text-amber-400 font-bold">
+            🚩 ॥ आदेश! अलख निरंजन! ॥ 🚩
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Invitation Callout Line (Replaces Leadership Names) -->
+    <section class="bg-white rounded-3xl p-8 sm:p-10 card-shadow border-2 border-[#EE7624]/60 text-center">
+      <p class="text-xl sm:text-3xl font-extrabold text-[#1A1A1A] leading-snug">
+        🚩 नाथशक्ती संघटना महाराष्ट्र राज्य व धर्म जागरण ट्रस्ट आयोजित नाथ जागृती यात्रेत <span class="text-[#EE7624]">आम्हीही येत आहोत, तुम्हीही या!</span> 🚩
+      </p>
     </section>
   </main>
 
